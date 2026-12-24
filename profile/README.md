@@ -8,7 +8,7 @@ You don't need to know how to code. Everything in the first table opens in your 
 
 | App | What it does |
 | --- | --- |
-| [Wardrobe Whisper](https://wardrobewhispertool.lovable.app/) | Turns the clothes you already own into outfits for the day. Not a marketing tool, but a good look at what a small business can build with AI. |
+| [Wardrobe Whisperer](https://wardrobewhispertool.lovable.app/) | Turns the clothes you already own into outfits for the day. Not a marketing tool, but a good look at what a small business can build with AI. |
 | [Lead Tool Opportunity Finder](https://leadtoolmarketing.lovable.app) | Answer a short quiz and get ideas for a quiz, calculator or scorecard that suits your business. |
 | [AI Content Quality Checker](https://aicontentgrader.lovable.app) | Paste in something AI wrote for you. Get a score and tips to make it better. |
 | [Claude Setup Guide](https://claudetraining.lovable.app) | Step by step help to set up Claude for your business and write better prompts. |
